@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loopwright"
+  short_description: "Iterate on a draft with evidence and a stop rule"
+  default_prompt: "Use $loopwright to improve my draft against explicit checks."
